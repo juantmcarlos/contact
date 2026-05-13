@@ -1,0 +1,122 @@
+* {
+  box-sizing: border-box;
+}
+body {
+    background-color: #000;
+    color: rgb(253, 228, 0, 0.85);
+    margin: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* 1. Teléfonos Pequeños (Por defecto) */
+/* Estilos generales aquí */
+
+main { width: 94%; margin: 0 auto; }
+h1 {
+    margin-block-start: 0.85rem;
+    margin-block-end: 0;
+    text-align: center;
+}
+h3 { text-align: center; }
+form fieldset {
+    display:flex;
+    flex-direction: column;
+    padding: 1rem;
+    margin-bottom: 2rem;
+}
+form fieldset div { margin:0.50rem 0; }
+form fieldset p {
+    margin-block-start: 0.15rem;
+    margin-block-end: 0.15rem;
+}
+form fieldset legend {
+    font-size: 1.15rem;
+}
+input[type="text"], input[type="email"], textarea {
+    width: 100%;
+    background-color: #000;
+    color: rgb(127, 255, 0, 0.75);
+    padding: 0.30rem 0.85rem; 
+    font-size: 1.10rem;
+    font-weight: 500;
+    margin: 0.45rem 0;
+}
+input[type="submit"] {
+    padding: 0.40rem 0.25rem; 
+    font-size: 1.10rem;
+    font-weight: 600;
+    border-radius: 1rem 0.75rem 0.25rem 0.54rem;
+    background-color: rgb(0, 111, 0, 0.75);
+    color: rgb(255, 255, 255, 0.8);
+}
+#result {
+    margin-top: 1.50rem;
+    padding: 0.65rem 0;
+    background-color: rgb(209, 225, 255, 1);
+    color: rgb(0, 0, 255, 0.85);
+    font-weight: 600;
+    text-align: center;
+}
+.volver { margin-top: 1.20rem; margin-left: 0.65rem; }
+.volver a {
+    padding: 0.25rem 0.50rem 0.25rem 1.25rem;
+    color: rgb(127, 255, 0);
+    background-color: rgb(127, 255, 0, 0.35);
+    text-decoration: none;
+    border-radius: 0.75rem 0.15rem 0.15rem 0.75rem;
+}
+.respuesta {
+    border: 10px double #ddd;
+    border-radius: 2rem;
+    padding: 2rem 1.25rem;
+}
+.contacto {
+    margin: 1rem auto;
+    border: 3px solid #aaa;
+    border-radius: 0.75rem;
+    padding: 1rem 1.25rem; 
+}
+.mensaje {
+    margin: 1rem auto;
+    border: 3px solid #bbb;
+    border-radius: 0.75rem;
+    padding: 1rem 1.25rem;
+}
+footer { width: 90%; margin: 2rem auto 1.5rem; }
+footer p {
+    display: flex;
+    flex-direction: row-reverse;
+}
+.firma {
+    display: block;
+    padding: 0.25rem 0.75rem 0.30rem;
+    border-radius: 0.65rem 0.25rem 0.95rem 0.45rem;
+    background-color: rgb(255, 229, 211, 1);
+    color: rgb(255, 106, 0, 0.95);
+    font-weight: 600;
+}
+
+/* 2. Teléfonos Grandes / Tablets verticales (≥ 576px) */
+@media (min-width: 576px) {
+    main { width: 90%; }
+}
+
+/* 3. Tablets Horizontales / Portátiles pequeños (≥ 768px) */
+@media (min-width: 768px) {
+    main { width: 85%; }
+}
+
+/* 4. Escritorio / Portátiles medios (≥ 992px) */
+@media (min-width: 992px) {
+    main { width: 80%; }
+}
+
+/* 5. Escritorio Grande (≥ 1200px) */
+@media (min-width: 1200px) {
+    main { width: 80%; }
+}
+
+/* 6. Pantallas extra grandes (≥ 1400px) */
+@media (min-width: 1400px) {
+    main { width: 70%; }
+}
